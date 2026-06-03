@@ -1,0 +1,208 @@
+/* ==========================================
+   CONFIGURAÇÕES GERAIS E VARIÁVEIS
+   ========================================== */
+:root {
+    --primary-color: #2e7d32;       /* Verde Agro (Sustentabilidade) */
+    --primary-hover: #1b5e20;       /* Verde escuro para efeitos hover */
+    --secondary-color: #1565c0;     /* Azul (Água e Tecnologia) */
+    --dark-color: #212121;          /* Grafite escuro para textos principais */
+    --light-bg: #f9fbf9;            /* Fundo ultra claro com sutil tom esverdeado */
+    --card-bg: #ffffff;             /* Fundo dos blocos de conteúdo */
+    --text-muted: #666666;          /* Cinza para textos secundários */
+    --border-radius: 8px;           /* Arredondamento padrão */
+    --transition-fast: 0.3s ease;   /* Velocidade de transições/animações */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: var(--light-bg);
+    color: var(--dark-color);
+    line-height: 1.6;
+}
+
+/* ==========================================
+   NAVEGAÇÃO / HEADER
+   ========================================== */
+header {
+    background-color: var(--card-bg);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+}
+
+.logo {
+    font-weight: 800;
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.logo span {
+    color: var(--secondary-color);
+}
+
+/* ==========================================
+   HERO SECTION (BANNER PRINCIPAL)
+   ========================================== */
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), 
+                url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #ffffff;
+    padding: 0 2rem;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    margin-bottom: 1.2rem;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+    max-width: 900px;
+}
+
+.hero p {
+    font-size: 1.3rem;
+    max-width: 700px;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+    font-weight: 300;
+}
+
+/* ==========================================
+   CONTEÚDO E GRID DE PILARES
+   ========================================== */
+main {
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+}
+
+.intro-section {
+    text-align: center;
+    margin-bottom: 4rem;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.intro-section h2 {
+    color: var(--primary-color);
+    font-size: 2.2rem;
+    margin-bottom: 1.5rem;
+    position: relative;
+}
+
+/* Linha decorativa abaixo do título */
+.intro-section h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: var(--secondary-color);
+    margin: 0.7rem auto 0 auto;
+    border-radius: 2px;
+}
+
+.intro-section p {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+}
+
+/* GRID RESPONSIVO */
+.grid-pilares {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2.5rem;
+    margin-bottom: 5rem;
+}
+
+.card {
+    background: var(--card-bg);
+    padding: 2.5rem 2rem;
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+    border-top: 5px solid var(--primary-color);
+    transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+.card h3 {
+    margin-bottom: 1rem;
+    color: var(--dark-color);
+    font-size: 1.4rem;
+}
+
+.card p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+/* Alterando a cor da borda do card do meio para destacar o equilíbrio */
+.card:nth-child(2) {
+    border-top-color: var(--secondary-color);
+}
+
+/* ==========================================
+   SEÇÃO INTERATIVA (SIMULADOR)
+   ========================================== */
+.simulador-section {
+    background: var(--card-bg);
+    padding: 3.5rem 2rem;
+    border-radius: var(--border-radius);
+    box-shadow: 0 10px 40px rgba(0,0,0,0.04);
+    text-align: center;
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+.simulador-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.simulador-section p {
+    color: var(--text-muted);
+    margin-bottom: 2rem;
+}
+
+/* BOTÕES */
+.btn-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.btn-acao {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    border: none;
+    padding: 0.9rem 2rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 3
